@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-134-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco1343",
+  "ontologySha256": "ee1b15f7d16e86e66bcd4420a34e9f78ed80f0ecd1d6c066ec1c6fca91538003",
+  "ontologyMetadataSha256": "c6f8e35d99771354985524ecfa6762bfa7184b5ff38fd49bc33cee74517764db",
+  "sdkTreeSha256": "73ebdd01dcfda81bcc5118984b6b0e3ffbcefc2d6508e570f08d4c7e9acf2b36",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "9f6f4e11462b45aa9597b5902bf6dafb8e7c8e8aed5373ff4bb73ef2b61d96ab"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "fc769105edd76ddc876aa77ead9587d52fd0ce0db0ba90831a5c967455d03138"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "860dc279d09e9dec2c4410b05848037eea5c31cfbcdec7b7df959b8dc8a1dc81"
+    },
+    {
+      "path": "sdk/ontology/actions/approveStaffSchedule.ts",
+      "sha256": "84d8e0e1871652792f99bb407809211e1a276c33f5c55aff520232779aaa6f52"
+    },
+    {
+      "path": "sdk/ontology/actions/escalateGovernorDecision.ts",
+      "sha256": "590f708fccdeaf2c3218d795252eb78ea3d779ff0f1d4b8bc2fdc4d34090f130"
+    },
+    {
+      "path": "sdk/ontology/actions/logAdministrativeIncident.ts",
+      "sha256": "1cf1529a88c1aac4648eca174b3c418f8269cdaea4e43198555625b69ae433f1"
+    },
+    {
+      "path": "sdk/ontology/actions/recordComplianceAudit.ts",
+      "sha256": "a1c906714bdf3130f468a2f4998d870bfd593f38b2819482e3ca53e6c120aa72"
+    },
+    {
+      "path": "sdk/ontology/actions/sendFamilyCorrespondence.ts",
+      "sha256": "484c73a135a28902349280b3bfba591c8c140cfe852d93f11b0b02c4b83b431b"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "eb1c2df73341e7919ae4b6039d799b347878c615291339814ec9fdb1efbdf3c9"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "ba5d72dc61d41518b72c980b96e211af0b584a3b0ecf934fcf31dba010f2865f"
+    },
+    {
+      "path": "sdk/ontology/objects/ComplianceRecord.ts",
+      "sha256": "667eb5e67464ad98543a61819108a47a9bffb505891a351ccfcf685801b4246b"
+    },
+    {
+      "path": "sdk/ontology/objects/FamilyCorrespondence.ts",
+      "sha256": "c552d2107730baa26e707d9a9d8b0884c04c9f1834b4a761f09f3a09ff5205a0"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDecision.ts",
+      "sha256": "81479711e30eb1268672acaada31cb7eba455a72f8a55f7a7b97d1951c4a6f2f"
+    },
+    {
+      "path": "sdk/ontology/objects/IncidentLog.ts",
+      "sha256": "76e00e96b58c78a6af5e9a1dccfef3e9a8c6e42026955ae0ee21ff4366abc6c8"
+    },
+    {
+      "path": "sdk/ontology/objects/ResidentRecord.ts",
+      "sha256": "c8ffc65c13f94a46f71cf2d873a6e6637736f79c7b5a8748986f86f580260b26"
+    },
+    {
+      "path": "sdk/ontology/objects/StaffSchedule.ts",
+      "sha256": "fc61a6822a9b2d7e246e6c63b0e7d96f9aa1894b00758b0d8cff3d36c21e709a"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
