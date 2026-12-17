@@ -1,5 +1,3 @@
-export { approveStaffSchedule } from './actions/approveStaffSchedule.js';
-export { escalateGovernorDecision } from './actions/escalateGovernorDecision.js';
-export { logAdministrativeIncident } from './actions/logAdministrativeIncident.js';
-export { recordComplianceAudit } from './actions/recordComplianceAudit.js';
-export { sendFamilyCorrespondence } from './actions/sendFamilyCorrespondence.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';

@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { ResidentRecord } from './ResidentRecord.js';
+import type { Isco1343SchemeEntry } from './Isco1343SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,32 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace FamilyCorrespondence {
+export namespace Isco1343Receipt {
   export type PropertyKeys =
-    | 'correspondenceType'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'isDelivered'
-    | 'residentRef'
-    | 'sentDate'
-    | 'subjectLine'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly residentRecord: $SingleLinkAccessor<ResidentRecord>;
+    readonly schemeEntry: $SingleLinkAccessor<Isco1343SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'CorrespondenceType'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly correspondenceType: $PropType['string'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -56,12 +58,6 @@ export namespace FamilyCorrespondence {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -74,27 +70,39 @@ export namespace FamilyCorrespondence {
     /**
      *   property status: active
      *
-     *   display name: 'IsDelivered'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly isDelivered: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ResidentRef'
+     *   display name: 'ReceiptId'
      */
-    readonly residentRef: $PropType['string'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'SentDate'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly sentDate: $PropType['timestamp'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'SubjectLine'
+     *   display name: 'RootCid'
      */
-    readonly subjectLine: $PropType['string'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -107,38 +115,44 @@ export namespace FamilyCorrespondence {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<FamilyCorrespondence, FamilyCorrespondence.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isco1343Receipt, Isco1343Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof FamilyCorrespondence.Props = keyof FamilyCorrespondence.Props,
-  > = $Osdk.Instance<FamilyCorrespondence, OPTIONS, K>;
+    K extends keyof Isco1343Receipt.Props = keyof Isco1343Receipt.Props,
+  > = $Osdk.Instance<Isco1343Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof FamilyCorrespondence.Props = keyof FamilyCorrespondence.Props,
+    K extends keyof Isco1343Receipt.Props = keyof Isco1343Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface FamilyCorrespondence extends $ObjectTypeDefinition {
+export interface Isco1343Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'FamilyCorrespondence';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isco1343Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: FamilyCorrespondence.ObjectSet;
-    props: FamilyCorrespondence.Props;
-    linksType: FamilyCorrespondence.Links;
-    strictProps: FamilyCorrespondence.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'FamilyCorrespondence';
-    description: 'Record of administrative correspondence sent to or received from resident families.';
-    displayName: 'Family Correspondence';
+    objectSet: Isco1343Receipt.ObjectSet;
+    props: Isco1343Receipt.Props;
+    linksType: Isco1343Receipt.Links;
+    strictProps: Isco1343Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isco1343Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISCO-1343.';
+    displayName: 'ISCO-1343 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,24 +160,24 @@ export interface FamilyCorrespondence extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      residentRecord: $ObjectMetadata.Link<ResidentRecord, false>;
+      schemeEntry: $ObjectMetadata.Link<Isco1343SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'CorrespondenceType'
+       *   display name: 'CanonicalTargetId'
        */
-      correspondenceType: $PropertyDef<'string', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -179,12 +193,6 @@ export interface FamilyCorrespondence extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -197,27 +205,39 @@ export interface FamilyCorrespondence extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IsDelivered'
+       *   display name: 'OntologyVerificationState'
        */
-      isDelivered: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ResidentRef'
+       *   display name: 'ReceiptId'
        */
-      residentRef: $PropertyDef<'string', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'SentDate'
+       *   display name: 'RepositoryAnchorId'
        */
-      sentDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'SubjectLine'
+       *   display name: 'RootCid'
        */
-      subjectLine: $PropertyDef<'string', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -230,22 +250,28 @@ export interface FamilyCorrespondence extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.FamilyCorrespondence';
+    rid: 'ri.Isco1343Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const FamilyCorrespondence = {
+export const Isco1343Receipt = {
   type: 'object',
-  apiName: 'FamilyCorrespondence',
+  apiName: 'Isco1343Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.FamilyCorrespondence',
+    rid: 'ri.Isco1343Receipt',
   },
-} satisfies FamilyCorrespondence & { internalDoNotUseMetadata: { rid: string } } as FamilyCorrespondence;
+} satisfies Isco1343Receipt & { internalDoNotUseMetadata: { rid: string } } as Isco1343Receipt;

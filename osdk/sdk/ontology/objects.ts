@@ -1,6 +1,6 @@
-export { ComplianceRecord } from './objects/ComplianceRecord.js';
-export { FamilyCorrespondence } from './objects/FamilyCorrespondence.js';
-export { GovernorDecision } from './objects/GovernorDecision.js';
-export { IncidentLog } from './objects/IncidentLog.js';
-export { ResidentRecord } from './objects/ResidentRecord.js';
-export { StaffSchedule } from './objects/StaffSchedule.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isco1343ConceptNode } from './objects/Isco1343ConceptNode.js';
+export { Isco1343CrosswalkEdge } from './objects/Isco1343CrosswalkEdge.js';
+export { Isco1343Receipt } from './objects/Isco1343Receipt.js';
+export { Isco1343SchemeEntry } from './objects/Isco1343SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
